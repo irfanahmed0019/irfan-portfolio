@@ -22,7 +22,7 @@ Personal portfolio of Irfan Ahammad J, a full-stack developer and AI/ML learner 
 
 ## Built with
 
-A single static `index.html` with embedded styles and scripts, deployed on Vercel. The layout adapts to phones, with a compact hero, labelled navigation and touch-friendly cards.
+A single static `index.html` with embedded styles and scripts. The live site is served from Cloudflare Pages. The layout adapts to phones, with a compact hero, labelled navigation and touch-friendly cards.
 
 ## Run locally
 
