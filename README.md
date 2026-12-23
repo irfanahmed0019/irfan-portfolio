@@ -2,7 +2,7 @@
 
 Personal portfolio of Irfan Ahammad J, a full-stack developer and AI/ML learner from Kerala, India.
 
-**Live site:** https://irfanbuildz.vercel.app/
+**Live site:** https://irfanbuildz.pages.dev/
 
 ## Screenshots
 
